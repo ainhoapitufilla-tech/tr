@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gimnasio PowerFit</title>
+  <style>
+    /* Estilos generales */
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+    header { background-color: #222; color: #fff; padding: 20px 0; text-align: center; }
+    nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; background-color: #333; }
+    nav ul li { margin: 0 15px; }
+    nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+    nav ul li a:hover { color: #ff9900; }
+
+    section { padding: 60px 20px; text-align: center; }
+    section:nth-child(even) { background-color: #e2e2e2; }
+
+    h1, h2 { margin-bottom: 20px; }
+    p { max-width: 600px; margin: auto; }
+
+    button { padding: 10px 20px; font-size: 16px; background-color: #ff9900; border: none; color: #fff; cursor: pointer; }
+    button:hover { background-color: #e68a00; }
+
+    footer { background-color: #222; color: white; text-align: center; padding: 20px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Gimnasio PowerFit</h1>
+  </header>
+
+  <!-- Menú de navegación -->
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#horarios">Horarios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Secciones -->
+  <section id="inicio">
+    <h2>Bienvenido a PowerFit</h2>
+    <p>¡Entrena con nosotros y alcanza tu mejor versión! Contamos con instalaciones modernas y entrenadores profesionales para ayudarte a conseguir tus metas.</p>
+    <button onclick="alert('¡Únete ahora!')">Únete ahora</button>
+  </section>
+
+  <section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <p>Ofrecemos clases de yoga, pilates, musculación, entrenamiento funcional y asesoramiento personalizado para todos los niveles.</p>
+  </section>
+
+  <section id="horarios">
+    <h2>Horarios</h2>
+    <p>Estamos abiertos de lunes a viernes de 6:00 a 22:00 y sábados de 8:00 a 14:00. ¡Encuentra el horario que mejor se adapte a ti!</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Dirección: Calle Ficticia 123, Ciudad. <br> Teléfono: 555-123-456 <br> Email: info@powerfit.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Gimnasio PowerFit. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
